@@ -64,7 +64,7 @@
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite,electron" alt="React, Next.js, Tailwind CSS, Redux, Vite, Electron" />
 
 <h3>Backend and data</h3>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,prisma,redis,mongodb" alt="Node.js, FastAPI, PostgreSQL, Prisma, Redis, MongoDB" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,prisma,redis,mongodb" alt="Node.js, Express, FastAPI, PostgreSQL, Prisma, Redis, MongoDB" />
 
 <h3>Tools and hosting</h3>
 <img src="https://skillicons.dev/icons?i=git,github,npm,docker,vercel" alt="Git, GitHub, npm, Docker, Vercel" />
