@@ -73,14 +73,6 @@
 
 ---
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=joylinton04&theme=github-dark&mode=dark" alt="GitHub contribution heatmap" width="100%" />
-</p>
-
----
-
 <h2 align="center">🏆 Achievements</h2>
 
 <p align="center">
